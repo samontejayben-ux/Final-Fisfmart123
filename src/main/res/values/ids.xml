@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="itemNameInput" type="id" />
+    <item name="weightInput" type="id" />
+    <item name="pricePerKiloInput" type="id" />
+    <item name="totalPrice" type="id" />
+    <item name="clearButton" type="id" />
+    <item name="historyList" type="id" />
+    <item name="grandTotal" type="id" />
+    <item name="clearHistoryButton" type="id" />
+    <item name="addButton" type="id" />
+</resources>

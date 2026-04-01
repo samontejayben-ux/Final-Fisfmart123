@@ -1,0 +1,135 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_background"
+    tools:context=".MainActivity">
+
+    <!-- App Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Samonte Fish Vendor"
+        android:textSize="24sp"
+        android:textColor="@color/green_text"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Item Name Input -->
+    <EditText
+        android:id="@+id/itemNameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Fish Name"
+        android:inputType="textPersonName"
+        android:background="@color/white"
+        android:textColor="@color/green_text"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Weight Input -->
+    <EditText
+        android:id="@+id/weightInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Weight (kg)"
+        android:inputType="numberDecimal"
+        android:background="@color/white"
+        android:textColor="@color/green_text"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Price per kilo Input -->
+    <EditText
+        android:id="@+id/pricePerKiloInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Price per kilo"
+        android:inputType="numberDecimal"
+        android:background="@color/white"
+        android:textColor="@color/green_text"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Total Price Display -->
+    <TextView
+        android:id="@+id/totalPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total Price: 0"
+        android:textSize="20sp"
+        android:textColor="@color/green_text"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/addButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Add"
+            android:textSize="10sp"
+            android:background="@color/green_dark"
+            android:textColor="@color/white"/>
+
+        <Button
+            android:id="@+id/clearButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Clear Inputs"
+            android:textSize="10sp"
+            android:background="@color/green_medium"
+            android:textColor="@color/white"
+            android:layout_marginStart="8dp"/>
+
+        <Button
+            android:id="@+id/clearHistoryButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Clear History"
+            android:textSize="10sp"
+            android:background="@color/green_light"
+            android:textColor="@color/white"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+    <!-- History Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="History"
+        android:textSize="20sp"
+        android:textColor="@color/green_text"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- ListView for History -->
+    <ListView
+        android:id="@+id/historyList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/white"
+        android:divider="@color/divider_color"
+        android:dividerHeight="1dp"/>
+
+    <!-- Grand Total -->
+    <TextView
+        android:id="@+id/grandTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grand Total: 0 PHP"
+        android:textSize="20sp"
+        android:textColor="@color/green_text"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

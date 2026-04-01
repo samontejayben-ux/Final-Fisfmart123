@@ -1,0 +1,9 @@
+<resources>
+    <color name="green_text">#2E7D32</color>
+    <color name="green_dark">#2E7D32</color>        <!-- Button Add -->
+    <color name="green_medium">#81C784</color>      <!-- Button Clear Inputs -->
+    <color name="green_light">#A5D6A7</color>       <!-- Button Clear History -->
+    <color name="white">#FFFFFF</color>
+    <color name="gray_background">#F0F0F0</color>
+    <color name="divider_color">#A5D6A7</color>
+</resources>
